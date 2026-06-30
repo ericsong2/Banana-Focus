@@ -1,0 +1,61 @@
+body {
+    background-color: #F0E76F;
+    text-align: center;
+    min-width: 300px;
+    min-height: 200px;
+    max-height: 400px;
+    color: #283F24;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}   
+h1 {
+    font-size: 30;  
+}
+.add-btn {
+    font-size: 16;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #ECB65F;
+    border-width:0.5mm;
+    border-color: #b9610e;
+    border-radius: 10%;
+    color: #b9610e;
+}
+
+.start-btn {
+    font-size: 20;
+    width: 80px;
+    height: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-width:0.5mm;
+    border-color: #b9610e;
+    background-color: #ECB65F;
+    border-radius: 10%;
+    color: #b9610e;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+p {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+}
+
+.remove-btn {
+    float: right;
+    right: 20px;
+    border-width: 0px;
+    background-color: rgb(218, 63, 63);
+    color: white;
+    border-radius: 1000px;
+    margin-top: 4px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+ul {
+    line-height: 2;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 14px;
+    text-align: left;
+    list-style-type:none;
+}

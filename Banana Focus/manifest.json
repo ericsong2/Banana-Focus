@@ -1,0 +1,23 @@
+{
+  "name": "Banana Focus",
+  "description": "Base Level Extension",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "banana_app.png"
+  },
+  "content_scripts": [
+        {
+        "js": ["scripts/block-page.js"],
+        "matches": 
+        [
+            "https://*/*"
+        ]
+        }
+    ]
+  
+}
